@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recordar para que no se repita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div id="progreso"></div>
+<nav class="nav" aria-label="Secciones"><div class="w">
+  <a href="#inicio">Inicio</a><a href="#biografia">Biografía</a><a href="#lugar">El lugar</a><a href="#holocausto">El Holocausto</a><a href="#sobre-mi">Sobre mí</a>
+</div></nav>
+
+<header class="hero" id="inicio">
+  <div class="luna" aria-hidden="true"></div>
+  <div class="niebla" aria-hidden="true"></div>
+  <div class="ascuas" id="ascuas" aria-hidden="true"></div>
+  <div class="w hero-in">
+  <h1>Recordar para que no se repita</h1>
+  <p class="lead">La vida de Adolf Hitler, los lugares donde ocurrió la historia y el genocidio que su régimen cometió contra millones de personas.</p>
+  <p class="aviso">Esta página es educativa. El nazismo fue una ideología criminal basada en el odio racial: se estudia para comprenderlo, honrar a las víctimas y rechazarlo.</p>
+  <a class="btn" href="#biografia">Comenzar</a>
+</div></header>
+
+<section class="sec claro" id="biografia"><div class="w">
+  <h2>Biografía</h2>
+  <p class="sub">Elige una etapa para ver cómo un político fracasado llegó al poder y destruyó Europa.</p>
+  <div class="bio">
+    <div class="tabs" role="tablist" aria-label="Etapas de la vida" id="tabs"></div>
+    <div class="panel fade" id="panel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="sec" id="lugar"><div class="w">
+  <h2>El lugar de los hechos</h2>
+  <p class="sub">La historia comenzó en Austria y Alemania y terminó extendiéndose por toda Europa. Toca un lugar para conocerlo.</p>
+  <div class="lugares" id="lugares"></div>
+  <div class="detalle fade" id="detalle" aria-live="polite"></div>
+</div></section>
+
+<section class="sec oscuro" id="holocausto"><div class="w">
+  <h2>El Holocausto</h2>
+  <p class="sub">Entre 1933 y 1945, el régimen nazi y sus colaboradores persiguieron y asesinaron de forma sistemática a los judíos de Europa y a otros grupos de personas.</p>
+  <div class="cifras">
+    <div class="cifra"><div class="n" id="contador">0</div><div class="t">judíos asesinados, aproximadamente</div></div>
+    <div class="cifra"><div class="n">2/3</div><div class="t">de los judíos que vivían en Europa</div></div>
+    <div class="cifra"><div class="n">1945</div><div class="t">año en que terminó la guerra y se liberaron los campos</div></div>
+  </div>
+  <div id="fases"></div>
+  <div class="vela-caja">
+    <h3>Un momento de memoria</h3>
+    <p class="sub" style="margin:0 auto">Enciende una vela por cada vida que no debió perderse.</p>
+    <div class="velas" id="velas" aria-hidden="true"></div>
+    <button id="btn-vela" type="button">Encender una vela</button>
+    <p class="conteo" id="conteo">Aún no hay velas encendidas.</p>
+  </div>
+</div></section>
+
+<section class="sec claro" id="sobre-mi"><div class="w">
+  <h2>Sobre mí</h2>
+  <p class="sub">Quién hizo esta página y cómo contactarme.</p>
+  <div class="yo">
+    <div class="avatar" id="avatar" aria-hidden="true">T</div>
+    <div>
+      <h3 id="yo-nombre"></h3>
+      <p id="yo-desc"></p>
+      <div class="chips" id="yo-chips"></div>
+      <button class="wa" id="btn-wa" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.82.83-3.02-.2-.31a8.2 8.2 0 1 1 6.95 3.83Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.33-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47a.9.9 0 0 0-.65.3c-.22.25-.85.83-.85 2.03s.87 2.36 1 2.52c.12.16 1.71 2.6 4.14 3.65 1.54.66 2.14.72 2.91.6.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>
+        Escríbeme por WhatsApp
+      </button>
+      <p id="aviso-wa" role="alert"></p>
+    </div>
+  </div>
+</div></section>
+
+<footer>Página educativa sobre memoria histórica. Nunca más.</footer>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>
